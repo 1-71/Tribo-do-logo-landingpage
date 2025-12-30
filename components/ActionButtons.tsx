@@ -43,9 +43,9 @@ const ActionButton: React.FC<ActionButtonProps> = ({ label, subLabel, icon, bgCo
 };
 
 export const ActionButtons: React.FC = () => {
-  const handleAtendimento = () => window.open('https://wa.me/5500000000000', '_blank');
-  const handleLocalizacao = () => window.open('https://maps.google.com', '_blank');
-  const handleAgendar = () => alert('Direcionando para agendamento de aula experimental...');
+  const handleAtendimento = () => window.open('https://api.whatsapp.com/send?phone=5571986470468&text=Olá%2C%20gostaria%20de%20saber%20um%20pouco%20mais%20sobre%20seus%20serviços.', '_blank');
+  const handleLocalizacao = () => window.open('https://www.google.com/maps/dir//Villas+Tênis+Clube+-+R.+Praia+do+Mucuripe,+S%2FN+-+Vilas+do+Atlântico,+Lauro+de+Freitas+-+BA,+42708-360/@-12.8884143,-38.3728997,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x7163f692702f941:0x4a16b88f80c93e12!2m2!1d-38.2904978!2d-12.8884272?entry=ttu&g_ep=EgoyMDI1MDMyNC4wIKXMDSoASAFQAw%3D%3D', '_blank');
+  const handleAgendar = () => window.open('https://api.whatsapp.com/send?phone=5571986470468&text=Olá%2C%20gostaria%20de%20marcar%20uma%20aula%20experimental', '_blank');
 
   return (
     <div className="w-full flex flex-col space-y-4 md:space-y-6">

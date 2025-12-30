@@ -6,9 +6,14 @@ export const Footer: React.FC = () => {
     <footer className="z-10 w-full py-10 px-6 border-t border-brand-greenDark/30 bg-black/60 backdrop-blur-md mt-auto">
       <div className="max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
         <div className="flex space-x-8 uppercase tracking-[0.2em] font-black text-[10px]">
-          <a href="#" className="text-gray-400 hover:text-brand-orange transition-all duration-300">Instagram</a>
-          <a href="#" className="text-gray-400 hover:text-brand-green transition-all duration-300">Facebook</a>
-          <a href="#" className="text-gray-400 hover:text-white transition-all duration-300">WhatsApp</a>
+          <a 
+            href="https://www.instagram.com/tribodolobo/" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="text-gray-400 hover:text-brand-orange transition-all duration-300"
+          >
+            Instagram
+          </a>
         </div>
         
         <div className="text-center md:text-right">
